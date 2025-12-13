@@ -5,6 +5,14 @@
     <title>Scanned Message</title>
     <style>
         body {
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scanned Message</title>
+    <style>
+        body {
             background: #0A1A2F;
             color: white;
             display: flex;
@@ -14,9 +22,18 @@
             font-family: Arial;
             text-align: center;
         }
+
         h1 {
-            font-size: 28px;
+            font-size: 28px;  /* default for desktop */
             padding: 20px;
+        }
+
+        /* Media query for mobile devices (Android phones) */
+        @media only screen and (max-width: 480px) {
+            h1 {
+                font-size: 40px; /* bigger text on mobile */
+                padding: 20px;
+            }
         }
     </style>
 </head>
@@ -32,4 +49,5 @@
 
 </body>
 </html>
+
 
